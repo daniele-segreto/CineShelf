@@ -1,0 +1,44 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 1.5rem;
+  background: #0f1118;
+  border-bottom: 1px solid #2f3446;
+}
+
+.navbar__brand {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #f5c518;
+}
+
+.navbar__links {
+  display: flex;
+  gap: 1.25rem;
+}
+
+.navbar__link {
+  color: #a0a4ad;
+  padding-bottom: 2px;
+  border-bottom: 2px solid transparent;
+}
+
+/* NavLink aggiunge da solo la classe "active" al link della pagina corrente */
+.navbar__link.active {
+  color: #f4f5f7;
+  border-bottom-color: #f5c518;
+}
+
+.navbar__badge {
+  display: inline-block;
+  min-width: 1.4em;
+  padding: 0 0.4em;
+  margin-left: 0.25rem;
+  border-radius: 999px;
+  background: #f5c518;
+  color: #14171f;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-align: center;
+}
